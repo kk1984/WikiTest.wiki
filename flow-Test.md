@@ -1,1 +1,3 @@
-Welcome to the WikiTest wiki!
+# フロー
+
+![フロー](./png/test.drawio.png)
